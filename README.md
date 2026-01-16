@@ -1,6 +1,6 @@
-## 👋 Olá, eu sou o Gabriel Costa
+## 👋 Oi, sou o Gabriel Costa
 
-Sou Analista de Dados Júnior, com formação em Estatística e Ciência de Dados
+Sou Analista de Dados Júnior, com formação (em andamento) em Estatística e Ciência de Dados
 pela UFBA, focado em Business Intelligence, MIS e Análise de Negócios.
 
 Tenho experiência em análise de dados, construção de dashboards em Power BI,
@@ -13,7 +13,6 @@ o que facilita a tradução de dados em insights para tomada de decisão.
 - Excel Avançado
 - Python
 - R
-- Estatística
 
 ### 📊 Projetos
 Aqui você encontrará projetos de:
@@ -23,5 +22,5 @@ Aqui você encontrará projetos de:
 - Análises estatísticas aplicadas ao negócio
 
 ### 📫 Contato
-- LinkedIn: (link)
+- LinkedIn: www.linkedin.com/in/ggbco
 - Email: gabrielcosta.stat@gmail.com
