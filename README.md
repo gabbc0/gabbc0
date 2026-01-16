@@ -1,16 +1,27 @@
-## Hi there 👋
+## 👋 Olá, eu sou o Gabriel Costa
 
-<!--
-**gabbc0/gabbc0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Analista de Dados Júnior, com formação em Estatística e Ciência de Dados
+pela UFBA, focado em Business Intelligence, MIS e Análise de Negócios.
 
-Here are some ideas to get you started:
+Tenho experiência em análise de dados, construção de dashboards em Power BI,
+uso de SQL para extração de dados e forte vivência operacional e comercial,
+o que facilita a tradução de dados em insights para tomada de decisão.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias
+- Power BI
+- SQL
+- Excel Avançado
+- Python
+- R
+- Estatística
+
+### 📊 Projetos
+Aqui você encontrará projetos de:
+- Análise Operacional (MIS)
+- Análise Comercial
+- Dashboards de BI
+- Análises estatísticas aplicadas ao negócio
+
+### 📫 Contato
+- LinkedIn: (link)
+- Email: gabrielcosta.stat@gmail.com
